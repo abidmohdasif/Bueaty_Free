@@ -8,7 +8,7 @@ UPDATE WORD_REL
 SET SYN_COL = 'blithe'
 WHERE WORD = 'insouciant';
 
--- QUESITON 3 
+-- QUESTION 3  Error Message (Can't Perform on a read-only)
 
 CREATE OR REPLACE VIEW WORD_REL (word, syn_col, ant_col) AS
 SELECT s.word_term, s.syn_word, a.ant_word
